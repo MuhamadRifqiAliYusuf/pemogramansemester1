@@ -15,4 +15,5 @@ Repository ini berisi kumpulan kode program dan tugas mata kuliah Pemrograman Da
 - `pemograman 8` - Materi Pertemuan 8
 - `pemograman 9` - Materi Pertemuan 9
 - `pemograman 10` - Materi Pertemuan 10
+- `modul 11` - Materi Modul 11
 - `Remedial` - Tugas Remedial (`Soal3_FPB_KPK.cpp`)
