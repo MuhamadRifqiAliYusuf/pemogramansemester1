@@ -6,14 +6,14 @@ Repository ini berisi kumpulan kode program dan tugas mata kuliah Pemrograman Da
 - **NIM:** 2641071
 
 ## Daftar Folder
-- `pemograman 1` - Pengenalan C++ & Input/Output
-- `pemograman 2` - Variabel & Tipe Data
-- `pemograman 3&4` - Percabangan (`if-else`, `switch`)
-- `pemograman 5` - Perulangan (`for`, `while`)
-- `pemograman 6` - Array
-- `pemograman 7` - Fungsi
-- `pemograman 8` - Materi Pertemuan 8
-- `pemograman 9` - Materi Pertemuan 9
-- `pemograman 10` - Materi Pertemuan 10
-- `modul 11` - Materi Modul 11
+- `modul 1` - Pengenalan C++ & Input/Output
+- `modul 2` - Variabel & Tipe Data
+- `modul 3&4` - Percabangan (`if-else`, `switch`)
+- `modul 5` - Perulangan (`for`, `while`)
+- `modul 6` - Array
+- `modul 7` - Fungsi
+- `modul 8` - Materi Pertemuan 8
+- `modul 9` - Materi Pertemuan 9
+- `modul 10` - Materi Pertemuan 10
+- `modul 11` - Struct & Studi Kasus Mahasiswa
 - `Remedial` - Tugas Remedial (`Soal3_FPB_KPK.cpp`)
